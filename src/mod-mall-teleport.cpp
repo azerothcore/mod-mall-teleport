@@ -6,6 +6,7 @@
 #include "Define.h"
 #include "GossipDef.h"
 #include "Player.h"
+#include "PlayerMovementMgr.h"
 #include "ScriptMgr.h"
 
 bool enabled;
@@ -70,7 +71,7 @@ public:
             float position_z = fields[3].Get<float>();
             float orientation = fields[4].Get<float>();
 
-            player->TeleportTo(map, position_x, position_y, position_z, orientation);
+            player->GetMovementMgr().TeleportTo(map, position_x, position_y, position_z, orientation);
 
         } while (result->NextRow());
 
@@ -104,7 +105,7 @@ public:
             float position_z = fields[3].Get<float>();
             float orientation = fields[4].Get<float>();
 
-            player->TeleportTo(map, position_x, position_y, position_z, orientation);
+            player->GetMovementMgr().TeleportTo(map, position_x, position_y, position_z, orientation);
 
         } while (result->NextRow());
 
