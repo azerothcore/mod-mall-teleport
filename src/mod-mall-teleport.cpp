@@ -3,6 +3,7 @@
 #include "Configuration/Config.h"
 #include "Creature.h"
 #include "DataMap.h"
+#include "DatabaseEnv.h"
 #include "Define.h"
 #include "GossipDef.h"
 #include "Player.h"
